@@ -200,12 +200,13 @@ A: Absolutely! Orca Editor includes functionality to bundle your project files i
 
 ## References
 
-- [WebContainer API Documentation](https://webcontainer.io/)
-- [React.js Official Website](https://reactjs.org/)
-- [TypeScript Documentation](https://www.typescriptlang.org/)
-- [Monaco Editor GitHub](https://github.com/microsoft/monaco-editor)
-- [Xterm.js Documentation](https://xtermjs.org/)
-- [Express.js Website](https://expressjs.com/)
+- [WebContainer API Documentation](https://webcontainer.io/)  
+- [React.js Official Website](https://reactjs.org/)  
+- [TypeScript Documentation](https://www.typescriptlang.org/)  
+- [Monaco Editor GitHub](https://github.com/microsoft/monaco-editor)  
+- [Xterm.js Documentation](https://xtermjs.org/)  
+- [Express.js Website](https://expressjs.com/)  
+- [WebContainer App on GitHub](https://github.com/jairayafranco/webcontainer-app)
 
 ---
 
