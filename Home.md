@@ -12,12 +12,14 @@ Welcome to the Orca Editor Wiki! This resource is designed to provide an in-dept
     - [Project Structure](#project-structure)
     - [Key Components](#key-components)
 4. [Features](#features)
-5. [How It Works](#how-it-works)
-6. [Technologies Used](#technologies-used)
-7. [Development & Contribution](#development--contribution)
-8. [Roadmap & Future Enhancements](#roadmap--future-enhancements)
-9. [FAQ](#faq)
-10. [References](#references)
+5. [Getting Started](#getting-started)
+6. [How to Use Orca Editor](#how-to-use-orca-editor)
+7. [How It Works](#how-it-works)
+8. [Technologies Used](#technologies-used)
+9. [Development & Contribution](#development--contribution)
+10. [Roadmap & Future Enhancements](#roadmap--future-enhancements)
+11. [FAQ](#faq)
+12. [References](#references)
 
 ---
 
@@ -47,36 +49,36 @@ The project is organized into several key directories and files that separate co
   
 - **Src Folder:**  
   Houses the core application logic, including:
-  - **App.tsx:** Entry point for the main React component.
-  - **Components:** Contains modular UI components like `Editor.tsx`, `Terminal.tsx`, `Navbar.tsx`, `Output.tsx`, and more.
-  - **Store & Utils:** Provide state management (using Zustand) and utility functions (e.g., file system operations, zip file creation).
+  - **App.tsx:** The entry point for the main React component.
+  - **Components:** Modular UI components like `Editor.tsx`, `Terminal.tsx`, `Navbar.tsx`, `Output.tsx`, and more.
+  - **Store & Utils:** State management (using Zustand) and utility functions (e.g., file system operations and ZIP file creation).
 
 ### Key Components
 
 - **Editor:**  
-  Integrates the Monaco Editor to provide a feature-rich code editing experience, complete with syntax highlighting, code completion, and error detection.
+  Integrates the Monaco Editor to provide a feature-rich code editing experience with syntax highlighting, code completion, and error detection.
 
 - **Terminal:**  
   Powered by Xterm.js, this component simulates a command-line interface, allowing users to interact with the in-browser environment.
 
 - **Navbar & Sidebar:**  
-  These components enhance navigation and accessibility, providing quick access to project functionalities and file management.
+  Enhance navigation and accessibility by providing quick access to project functionalities and file management.
 
 - **Output Panel:**  
-  Displays runtime logs and execution results, giving users immediate feedback on their code.
+  Displays runtime logs and execution results, offering immediate feedback on code execution.
 
 - **Resizable Layouts:**  
-  Custom splitter components (e.g., `SampleSplitter.tsx`) allow users to adjust the size of various panels for a personalized workspace.
+  Custom splitter components (e.g., `SampleSplitter.tsx`) let users adjust the size of various panels for a personalized workspace.
 
 ---
 
 ## Features
 
 - **In-Browser Code Execution:**  
-  Execute both Node.js and Python applications directly in the browser within a secure, isolated environment.
+  Run both Node.js and Python applications directly in the browser within a secure, isolated environment.
 
 - **Real-Time Code Editing:**  
-  Benefit from an interactive coding experience with live syntax checking, auto-completion, and instant error detection.
+  Enjoy an interactive coding experience with live syntax checking, auto-completion, and instant error detection.
 
 - **Integrated Terminal:**  
   Use an embedded terminal to run commands, manage processes, and view execution logs in real time.
@@ -85,28 +87,80 @@ The project is organized into several key directories and files that separate co
   Organize and manage your project files seamlessly with a built-in file explorer.
 
 - **Instant Preview & Hot Reload:**  
-  Witness immediate updates in your application as you code, without the need for manual refreshes.
+  See immediate updates in your application as you code—no manual refresh required.
 
 - **NPM Package & Python Module Support:**  
-  Extend your projects by installing npm packages or leveraging popular Python libraries within the browser.
+  Extend your projects by installing npm packages or leveraging popular Python libraries directly in the browser.
 
 - **Responsive, Modular Layout:**  
   Customize your workspace with adjustable panels for the editor, terminal, and output, tailored to your coding style.
+
+- **Additional Features:**  
+  Recent updates include support for file uploads, making it even easier to integrate external files into your project.
+
+---
+
+## Getting Started
+
+Follow these simple steps to begin using Orca Editor:
+
+1. **Open Your Browser:**  
+   Navigate to the Orca Editor URL (e.g., [orcaeditor.vercel.app](https://orcaeditor.vercel.app/)).  
+   *No installation is required—just open your browser and start coding!*
+
+2. **Wait for Initialization:**  
+   When you first load the page, the WebContainer environment initializes in the background.  
+   You'll soon see the main interface divided into panels for the editor, terminal, output, and file explorer.
+
+3. **Explore the Layout:**  
+   - **Navbar:** Access project functions such as downloading your project as a ZIP.
+   - **Sidebar:** Browse your project’s virtual file system.
+   - **Editor:** Start typing or editing code with features like syntax highlighting and auto-completion.
+   - **Terminal:** Interact with your environment, run commands, and view log outputs.
+   - **Output Panel:** Monitor application logs and execution results.
+
+4. **File Uploads:**  
+   If you have files to add, use the integrated file upload feature (if available) to import them directly into your project.
+
+---
+
+## How to Use Orca Editor
+
+Here’s a quick guide on using Orca Editor effectively:
+
+- **Editing Code:**  
+  The main editor is powered by the Monaco Editor. Simply click inside the editor panel to start coding. Your changes are reflected in real time.
+
+- **Running Your Code:**  
+  - For Node.js projects, open the terminal and run commands as you would in a typical development environment.
+  - For Python applications, ensure your code is saved and execute it directly via the terminal.
+
+- **Managing Files:**  
+  Use the sidebar file explorer to create, delete, or rearrange files in your project. The virtual file system is fully integrated with the in-browser environment.
+
+- **Downloading Your Project:**  
+  Click the download button (represented by a download icon in the navbar) to bundle your project files into a ZIP archive. This is especially useful for backups or transferring your work to another environment.
+
+- **Using the Terminal:**  
+  Interact with your project using the embedded terminal. It supports standard command-line operations, making it easy to install packages, run scripts, or debug your code.
+
+- **Customizing Your Workspace:**  
+  Adjust the layout using resizable panels. Simply click and drag the splitter bars between the editor, terminal, and output panels to find the setup that best suits your workflow.
 
 ---
 
 ## How It Works
 
-Orca Editor creates a virtualized development environment by harnessing the **WebContainer API**. This technology allows the application to run a fully-featured Node.js and Python runtime directly in your browser. When you write and save your code, the following process occurs:
+Orca Editor creates a virtualized development environment by harnessing the **WebContainer API**. This technology allows the application to run a fully featured Node.js and Python runtime directly in your browser. When you write and save your code, the following process occurs:
 
 1. **Code Compilation & Execution:**  
    The written code is dynamically compiled and executed within the sandboxed runtime.
-   
+
 2. **Live Feedback:**  
    The integrated terminal and output panel provide immediate feedback, including error logs, console outputs, and live application previews.
 
 3. **File Management:**  
-   The virtual file system lets you create, modify, and organize project files, which can be bundled (e.g., downloaded as a ZIP archive) when needed.
+   The virtual file system lets you create, modify, and organize project files, which can be bundled into a downloadable ZIP archive when needed.
 
 This real-time interaction and rapid feedback loop significantly enhance the development experience, making it ideal for both rapid prototyping and educational purposes.
 
@@ -115,28 +169,28 @@ This real-time interaction and rapid feedback loop significantly enhance the dev
 ## Technologies Used
 
 - **WebContainer API:**  
-  Simulates in-browser Node.js and Python environments, enabling secure, isolated code execution.
+  Simulates in-browser Node.js and Python environments for secure, isolated code execution.
 
 - **React.js:**  
   Powers the dynamic, component-based user interface.
 
 - **TypeScript:**  
-  Provides static typing, increasing code reliability and developer productivity.
+  Enhances code reliability with static typing.
 
 - **Monaco Editor:**  
-  Delivers a comprehensive, feature-rich code editing experience.
+  Provides a comprehensive, feature-rich code editing experience.
 
 - **Xterm.js:**  
   Implements an in-browser terminal for executing commands and managing processes.
 
 - **Express.js & Node.js:**  
-  Underpin the JavaScript/TypeScript runtime environment.
+  Underpin the runtime environment for JavaScript/TypeScript projects.
 
 - **Python Runtime:**  
-  Supports the execution of Python scripts, expanding the platform's versatility.
+  Supports the execution of Python scripts.
 
 - **Web Workers:**  
-  Enhance performance by offloading intensive tasks to background threads.
+  Offload resource-intensive tasks to background threads for improved performance.
 
 ---
 
@@ -157,7 +211,7 @@ Developers interested in contributing to Orca Editor can work with a modern deve
 - **Issue Tracking:**  
   Report bugs and request features through the project's issue tracker on GitHub.
 
-For detailed instructions on setting up the development environment, refer to the `CONTRIBUTING.md` file in the repository.
+For detailed instructions on setting up the development environment, please refer to the `CONTRIBUTING.md` file in the repository.
 
 ---
 
@@ -191,7 +245,7 @@ A: No! Orca Editor runs entirely in your browser using modern Web APIs, so no lo
 A: Currently, Orca Editor supports both Node.js (JavaScript/TypeScript) and Python, with plans to expand language support in future releases.
 
 **Q: Is my code secure within the editor?**  
-A: Yes, the in-browser sandboxed environment provided by the WebContainer API ensures that your code runs in an isolated and secure environment.
+A: Yes, the in-browser sandboxed environment provided by the WebContainer API ensures that your code runs in an isolated and secure space.
 
 **Q: Can I download my project?**  
 A: Absolutely! Orca Editor includes functionality to bundle your project files into a downloadable ZIP archive.
@@ -206,7 +260,7 @@ A: Absolutely! Orca Editor includes functionality to bundle your project files i
 - [Monaco Editor GitHub](https://github.com/microsoft/monaco-editor)  
 - [Xterm.js Documentation](https://xtermjs.org/)  
 - [Express.js Website](https://expressjs.com/)  
-- [WebContainer App on GitHub](https://github.com/jairayafranco/webcontainer-app)
+- [Orca Editor GitHub Repository](https://github.com/jairayafranco/webcontainer-app)
 
 ---
 
